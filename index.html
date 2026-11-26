@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Campus - Room Availability Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">SC</div>
+            <div>
+                <h1>Smart Campus</h1>
+                <p>Room Availability Checker</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="intro">
+            <span class="badge">CAMPUS BOOKING SYSTEM</span>
+            <h2>Check Room Availability</h2>
+            <p>Select your preferred time and check whether the room is available.</p>
+        </section>
+
+        <section class="booking-card">
+            <h3>Booking Details</h3>
+
+            <form id="bookingForm">
+                <div class="form-group">
+                    <label for="startTime">Start Date and Time</label>
+                    <input type="datetime-local" id="startTime" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="duration">Duration</label>
+                    <select id="duration">
+                        <option value="30">30 minutes</option>
+                        <option value="60" selected>60 minutes</option>
+                        <option value="90">90 minutes</option>
+                        <option value="120">120 minutes</option>
+                        <option value="121">121 minutes (test)</option>
+                    </select>
+                </div>
+
+                <button type="submit" id="checkButton">Check Availability</button>
+            </form>
+
+            <div id="result" class="result hidden" role="status" aria-live="polite">
+                <h3 id="resultTitle"></h3>
+                <p id="resultMessage"></p>
+            </div>
+        </section>
+
+        <section class="info-card">
+            <h3>Room Information</h3>
+            <div class="room-status">
+                <span class="status-dot"></span>
+                <span>Room 101</span>
+                <span class="status-text">Normally available</span>
+            </div>
+            <p class="note">This is a fictional campus room used for demonstration and testing.</p>
+        </section>
+
+        <section class="bookings-card">
+            <h3>Existing Bookings</h3>
+            <div id="bookingsList"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Software Engineering — Practice Work #12</p>
+        <p>Smart

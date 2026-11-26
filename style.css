@@ -1,0 +1,185 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f5f9;
+    color: #202b3c;
+}
+
+.header {
+    background: #172b4d;
+    color: white;
+    padding: 22px 8%;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    background: #5278d9;
+    padding: 14px;
+    border-radius: 12px;
+    font-weight: bold;
+}
+
+.header h1 {
+    font-size: 22px;
+}
+
+.header p {
+    color: #c5d1e5;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+.container {
+    max-width: 850px;
+    margin: 45px auto;
+    padding: 0 20px;
+}
+
+.intro {
+    margin-bottom: 28px;
+}
+
+.badge {
+    color: #5278d9;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.intro h2 {
+    font-size: 30px;
+    margin: 12px 0;
+}
+
+.intro p {
+    color: #718096;
+}
+
+.booking-card,
+.info-card,
+.bookings-card {
+    background: white;
+    padding: 28px;
+    border-radius: 12px;
+    margin-bottom: 22px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.04);
+}
+
+h3 {
+    margin-bottom: 22px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 9px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #dce2ec;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid #5278d9;
+    border-color: transparent;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background: #315fc5;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #244b9e;
+}
+
+.result {
+    margin-top: 22px;
+    padding: 18px;
+    border-radius: 8px;
+}
+
+.result.available {
+    background: #e5f7ed;
+    color: #187443;
+}
+
+.result.unavailable {
+    background: #fff0ed;
+    color: #b43e30;
+}
+
+.result h3 {
+    margin-bottom: 8px;
+}
+
+.hidden {
+    display: none;
+}
+
+.room-status {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: bold;
+}
+
+.status-dot {
+    width: 10px;
+    height: 10px;
+    background: #24b46b;
+    border-radius: 50%;
+}
+
+.status-text {
+    color: #24a466;
+    font-size: 13px;
+    margin-left: auto;
+}
+
+.note {
+    margin-top: 15px;
+    color: #8490a3;
+    font-size: 13px;
+}
+
+.booking-item {
+    padding: 13px;
+    background: #f5f7fb;
+    border-radius: 7px;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px
+}
